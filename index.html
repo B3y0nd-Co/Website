@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B3YOND Co. — Go Beyond.</title>
+  <meta name="description" content="B3YOND Co. is a founder-led software company building practical tools for businesses and real-world connections.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1729" media="(prefers-color-scheme: dark)">
+  <script>
+    try {
+      const theme = localStorage.getItem("b3yond-theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="favicon-dark.svg" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/brand/theme-colors.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="B3YOND Co. home">
+        <img class="theme-light" src="assets/brand/b3yond-icon-horizontal-light.svg" width="245" height="67" alt="B3YOND — Software &amp; Technology">
+        <img class="theme-dark" src="assets/brand/b3yond-icon-horizontal-dark.svg" width="245" height="67" alt="B3YOND — Software &amp; Technology">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-button" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden>
+        <span class="theme-light" aria-hidden="true">☾ <span class="mode-label">Dark</span></span>
+        <span class="theme-dark" aria-hidden="true">☀ <span class="mode-label">Light</span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Go <span class="accent">Beyond<span class="period">.</span></span></h1>
+        <p class="hero-lede">Software for people and businesses.</p>
+        <p class="hero-description">B3YOND is a software company focused on helping people connect and making everyday work easier. We're starting with two projects and building from there.</p>
+        <div class="hero-links">
+          <a class="primary-link" href="#projects">View our projects <span aria-hidden="true">↓</span></a>
+          <a class="inline-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit-glow"></div>
+        <div class="orbit-ring orbit-outer"></div>
+        <div class="orbit-ring orbit-inner"></div>
+        <div class="orbit-ring orbit-core"></div>
+        <span class="orbit-point orbit-point-top"></span>
+        <span class="orbit-point orbit-point-bottom"></span>
+        <img class="hero-mark theme-light" src="assets/brand/b3yond-portrait-symbol-light.svg" alt="" width="405" height="440">
+        <img class="hero-mark theme-dark" src="assets/brand/b3yond-portrait-symbol-dark.svg" alt="" width="405" height="440">
+      </div>
+    </section>
+
+    <section class="projects container" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Current projects</h2>
+      <div class="project-list">
+        <article class="project-row">
+          <div class="project-main">
+            <p class="project-status"><span aria-hidden="true"></span> In development</p>
+            <h3>PeerThread</h3>
+            <p>PeerThread is being developed to help people discover skilled individuals, local businesses and services nearby, and connect with people they might not otherwise meet.</p>
+          </div>
+          <dl class="project-detail">
+            <div><dt>Focus</dt><dd>Local discovery &amp; networking</dd></div>
+            <div><dt>Current stage</dt><dd>Android prototype; exploring the next direction</dd></div>
+          </dl>
+        </article>
+        <article class="project-row">
+          <div class="project-main">
+            <p class="project-status"><span aria-hidden="true"></span> Prototype</p>
+            <h3>Salon management</h3>
+            <p>A salon application that brings appointment scheduling and transaction reporting into one place. The goal is to make the day-to-day side of running a salon simpler.</p>
+          </div>
+          <dl class="project-detail">
+            <div><dt>Focus</dt><dd>Business software</dd></div>
+            <div><dt>Current stage</dt><dd>Scheduling &amp; reporting prototype</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="about container" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About B3YOND</h2>
+      <div class="founder-note">
+        <div class="founder-mark" aria-hidden="true">
+          <img class="theme-light" src="assets/brand/b3yond-portrait-symbol-light.svg" width="405" height="440" alt="">
+          <img class="theme-dark" src="assets/brand/b3yond-portrait-symbol-dark.svg" width="405" height="440" alt="">
+        </div>
+        <div>
+          <p>Hi, I'm Kristian Lopez-Reyes, the founder of B3YOND. I'm a computer science student with a passion for building software and finding ways to put it to use in the real world.</p>
+          <p>I'm building B3YOND one project at a time. My goal is to create technology that has a purpose, solves real problems, and respects the people using it.</p>
+          <p class="founder-signature">Kristian Lopez-Reyes <span>Founder, B3YOND Co.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <div>
+          <h2 id="contact-title">Let's connect</h2>
+          <p>Have an idea, question, or something you'd like to work on together?</p>
+        </div>
+        <a class="contact-link" href="mailto:contact@b3yond.co">contact@b3yond.co <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer container">
+    <a href="#top" class="footer-brand" aria-label="B3YOND Co. home">
+      <img class="theme-light" src="assets/brand/b3yond-icon-symbol-light.svg" width="48" height="41" alt="">
+      <img class="theme-dark" src="assets/brand/b3yond-icon-symbol-dark.svg" width="48" height="41" alt="">
+      <span>B3YOND Co.</span>
+    </a>
+    <span>© 2026 B3YOND Co.</span>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
